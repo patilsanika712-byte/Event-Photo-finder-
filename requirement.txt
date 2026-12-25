@@ -1,0 +1,7 @@
+streamlit
+deepface
+tf-keras
+numpy
+opencv-python-headless
+Pillow
+google-api-python-client
